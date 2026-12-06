@@ -1,0 +1,12 @@
+[
+{"id":"kestrel","name":"Kestrel R2","type":"coupe","class":"B","color":2845070,"price":18000,"hp":365,"mass":1550,"max":255,"drive":"RWD","w":1.88,"l":4.48,"h":1.40,"grip":1.02,"engine":"I6"},
+{"id":"sakura","name":"Sakura 86 RS","type":"coupe","class":"C","color":15028777,"price":16000,"hp":230,"mass":1240,"max":218,"drive":"RWD","w":1.74,"l":4.22,"h":1.27,"grip":0.96,"engine":"I4"},
+{"id":"trail","name":"Atlas Trail X","type":"SUV","class":"C","color":7952971,"price":19500,"hp":310,"mass":2190,"max":190,"drive":"AWD","w":2.03,"l":4.85,"h":1.98,"r":0.47,"grip":1.14,"engine":"V6"},
+{"id":"vortex","name":"Vortex GT-R","type":"coupe","class":"A","color":15550015,"price":67000,"hp":570,"mass":1680,"max":315,"drive":"AWD","w":1.96,"l":4.64,"h":1.35,"grip":1.16,"engine":"V6","wing":true},
+{"id":"monarch","name":"Monarch V8","type":"coupe","class":"A","color":3066411,"price":54000,"hp":525,"mass":1810,"max":290,"drive":"RWD","w":1.99,"l":4.83,"h":1.40,"grip":0.99,"engine":"V8"},
+{"id":"strada","name":"Strada V12 SV","type":"super","class":"S1","color":15482639,"price":285000,"hp":780,"mass":1510,"max":350,"drive":"AWD","w":2.05,"l":4.71,"h":1.10,"grip":1.28,"engine":"V12","wing":true},
+{"id":"apex","name":"Apex GT Clubsport","type":"super","class":"S1","color":15856113,"price":196000,"hp":525,"mass":1380,"max":310,"drive":"RWD","w":1.98,"l":4.54,"h":1.26,"grip":1.35,"engine":"Flat6","wing":true},
+{"id":"nord","name":"Nord Valkyr RS","type":"hyper","class":"S2","color":12174796,"price":850000,"hp":1280,"mass":1420,"max":410,"drive":"RWD","w":2.03,"l":4.69,"h":1.08,"grip":1.36,"engine":"V8","wing":true},
+{"id":"ion","name":"ION E-Vector","type":"hyper","class":"S2","color":3674059,"price":710000,"hp":1450,"mass":1980,"max":395,"drive":"AWD","w":2.01,"l":4.78,"h":1.16,"grip":1.38,"engine":"EV"},
+{"id":"rally","name":"Ridge Rally 4","type":"sedan","class":"B","color":2783934,"price":32500,"hp":335,"mass":1425,"max":245,"drive":"AWD","w":1.83,"l":4.51,"h":1.47,"grip":1.18,"engine":"I4","wing":true}
+]
